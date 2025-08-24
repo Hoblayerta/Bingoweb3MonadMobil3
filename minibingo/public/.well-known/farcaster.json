@@ -1,0 +1,11 @@
+{
+  "version": "1",
+  "name": "MiniBingo",
+  "iconUrl": "https://your-deployed-app.com/icon.png",
+  "homeUrl": "https://your-deployed-app.com/",
+  "imageUrl": "https://your-deployed-app.com/screenshot.png",
+  "buttonTitle": "🎯 Play Bingo",
+  "splashImageUrl": "https://your-deployed-app.com/splash.png",
+  "splashBackgroundColor": "#1a1a1a",
+  "webhookUrl": "https://your-deployed-app.com/api/webhook"
+}
